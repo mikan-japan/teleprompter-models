@@ -6,6 +6,8 @@ credit table):
 
 - zh: Paraformer-large-Chuan — ASLP-lab / WSChuan-ASR, a fine-tune of
   Alibaba FunASR Paraformer-large — Apache-2.0 + FunASR Model License
+- sensevoice: SenseVoice-Small — Alibaba FunAudioLLM / FunASR
+  (https://github.com/FunAudioLLM/SenseVoice) — FunASR Model License
 - ko: Zipformer Korean 2024-06-24 — johnBamma / icefall, trained on
   KsponSpeech provided by AI Hub (NIA) — Apache-2.0
 - ru: GigaAM v2 — SberDevices / GigaChat Team — MIT
@@ -245,7 +247,8 @@ SOFTWARE.
 ## FunASR Model License Agreement
 
 The Chinese language pack is a fine-tune of Alibaba FunASR's
-Paraformer-large and is additionally subject to the FunASR Model License
+Paraformer-large, and the sensevoice pack is Alibaba FunAudioLLM's
+SenseVoice-Small; both are subject to the FunASR Model License
 Agreement: https://github.com/modelscope/FunASR/blob/main/MODEL_LICENSE
 (free use, copying, modification and sharing; source and author
 attribution and retention of model names required — satisfied above).
