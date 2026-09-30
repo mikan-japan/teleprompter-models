@@ -12,6 +12,9 @@ credit table):
   KsponSpeech provided by AI Hub (NIA) — Apache-2.0
 - ru: GigaAM v2 — SberDevices / GigaChat Team — MIT
 - multi: Whisper small — OpenAI — MIT
+- nb: NB-Whisper small (verbatim) — National Library of Norway, NbAiLab
+  (https://huggingface.co/NbAiLab/nb-whisper-small-verbatim), a fine-tune
+  of OpenAI Whisper small — Apache-2.0
 
 All files are modified from the originals (ONNX conversion via
 k2-fsa/sherpa-onnx, int8 pruning/repackaging by MIKAN LLC).
